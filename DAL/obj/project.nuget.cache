@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "3kpmEFlEyJo=",
+  "success": true,
+  "projectFilePath": "C:\\Projects\\RailwayTicketSystem\\DAL\\DAL.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Alex\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}

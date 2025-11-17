@@ -1,0 +1,16 @@
+[
+  {
+    "Id": 1,
+    "Number": "101",
+    "Type": "Інтерсіті",
+    "Capacity": 50,
+    "AvailableSeats": 50
+  },
+  {
+    "Id": 2,
+    "Number": "1",
+    "Type": "1",
+    "Capacity": 50,
+    "AvailableSeats": 50
+  }
+]

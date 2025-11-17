@@ -1,0 +1,343 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projects\\RailwayTicketSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D0ECC674-0A2B-4511-AB8B-2327D5FD2137}|PL\\PL.csproj|c:\\projects\\railwayticketsystem\\pl\\helpers\\consolehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0ECC674-0A2B-4511-AB8B-2327D5FD2137}|PL\\PL.csproj|solutionrelative:pl\\helpers\\consolehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0ECC674-0A2B-4511-AB8B-2327D5FD2137}|PL\\PL.csproj|c:\\projects\\railwayticketsystem\\pl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0ECC674-0A2B-4511-AB8B-2327D5FD2137}|PL\\PL.csproj|solutionrelative:pl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C46765CF-5F68-4FBF-8816-F6B12205EACC}|BLL\\BLL.csproj|c:\\projects\\railwayticketsystem\\bll\\services\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C46765CF-5F68-4FBF-8816-F6B12205EACC}|BLL\\BLL.csproj|solutionrelative:bll\\services\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C46765CF-5F68-4FBF-8816-F6B12205EACC}|BLL\\BLL.csproj|c:\\projects\\railwayticketsystem\\bll\\exceptions\\overcapacityexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C46765CF-5F68-4FBF-8816-F6B12205EACC}|BLL\\BLL.csproj|solutionrelative:bll\\exceptions\\overcapacityexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B24ABA2F-73B3-43D9-B731-3BBBC6D04711}|Tests\\Tests.csproj|c:\\projects\\railwayticketsystem\\tests\\bookingservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B24ABA2F-73B3-43D9-B731-3BBBC6D04711}|Tests\\Tests.csproj|solutionrelative:tests\\bookingservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0ECC674-0A2B-4511-AB8B-2327D5FD2137}|PL\\PL.csproj|c:\\projects\\railwayticketsystem\\pl\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0ECC674-0A2B-4511-AB8B-2327D5FD2137}|PL\\PL.csproj|solutionrelative:pl\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02FFB4B2-ECF7-4B56-945F-AFA48AB31DFA}|DAL\\DAL.csproj|c:\\projects\\railwayticketsystem\\dal\\bookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02FFB4B2-ECF7-4B56-945F-AFA48AB31DFA}|DAL\\DAL.csproj|solutionrelative:dal\\bookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02FFB4B2-ECF7-4B56-945F-AFA48AB31DFA}|DAL\\DAL.csproj|c:\\projects\\railwayticketsystem\\dal\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02FFB4B2-ECF7-4B56-945F-AFA48AB31DFA}|DAL\\DAL.csproj|solutionrelative:dal\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02FFB4B2-ECF7-4B56-945F-AFA48AB31DFA}|DAL\\DAL.csproj|c:\\projects\\railwayticketsystem\\dal\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02FFB4B2-ECF7-4B56-945F-AFA48AB31DFA}|DAL\\DAL.csproj|solutionrelative:dal\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02FFB4B2-ECF7-4B56-945F-AFA48AB31DFA}|DAL\\DAL.csproj|c:\\projects\\railwayticketsystem\\dal\\jsonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02FFB4B2-ECF7-4B56-945F-AFA48AB31DFA}|DAL\\DAL.csproj|solutionrelative:dal\\jsonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02FFB4B2-ECF7-4B56-945F-AFA48AB31DFA}|DAL\\DAL.csproj|c:\\projects\\railwayticketsystem\\dal\\routerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02FFB4B2-ECF7-4B56-945F-AFA48AB31DFA}|DAL\\DAL.csproj|solutionrelative:dal\\routerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02FFB4B2-ECF7-4B56-945F-AFA48AB31DFA}|DAL\\DAL.csproj|c:\\projects\\railwayticketsystem\\dal\\trainrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02FFB4B2-ECF7-4B56-945F-AFA48AB31DFA}|DAL\\DAL.csproj|solutionrelative:dal\\trainrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{521FECBB-450C-4B7E-8A78-180BE4C488DE}|Models\\Models.csproj|c:\\projects\\railwayticketsystem\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{521FECBB-450C-4B7E-8A78-180BE4C488DE}|Models\\Models.csproj|solutionrelative:models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{521FECBB-450C-4B7E-8A78-180BE4C488DE}|Models\\Models.csproj|c:\\projects\\railwayticketsystem\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{521FECBB-450C-4B7E-8A78-180BE4C488DE}|Models\\Models.csproj|solutionrelative:models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{521FECBB-450C-4B7E-8A78-180BE4C488DE}|Models\\Models.csproj|c:\\projects\\railwayticketsystem\\models\\route.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{521FECBB-450C-4B7E-8A78-180BE4C488DE}|Models\\Models.csproj|solutionrelative:models\\route.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{521FECBB-450C-4B7E-8A78-180BE4C488DE}|Models\\Models.csproj|c:\\projects\\railwayticketsystem\\models\\train.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{521FECBB-450C-4B7E-8A78-180BE4C488DE}|Models\\Models.csproj|solutionrelative:models\\train.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B24ABA2F-73B3-43D9-B731-3BBBC6D04711}|Tests\\Tests.csproj|c:\\projects\\railwayticketsystem\\tests\\tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B24ABA2F-73B3-43D9-B731-3BBBC6D04711}|Tests\\Tests.csproj|solutionrelative:tests\\tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0ECC674-0A2B-4511-AB8B-2327D5FD2137}|PL\\PL.csproj|c:\\projects\\railwayticketsystem\\pl\\pl.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D0ECC674-0A2B-4511-AB8B-2327D5FD2137}|PL\\PL.csproj|solutionrelative:pl\\pl.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C46765CF-5F68-4FBF-8816-F6B12205EACC}|BLL\\BLL.csproj|c:\\projects\\railwayticketsystem\\bll\\bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C46765CF-5F68-4FBF-8816-F6B12205EACC}|BLL\\BLL.csproj|solutionrelative:bll\\bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BookingServiceTests.cs",
+              "DocumentMoniker": "C:\\Projects\\RailwayTicketSystem\\Tests\\BookingServiceTests.cs",
+              "RelativeDocumentMoniker": "Tests\\BookingServiceTests.cs",
+              "ToolTip": "C:\\Projects\\RailwayTicketSystem\\Tests\\BookingServiceTests.cs",
+              "RelativeToolTip": "Tests\\BookingServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T14:36:21.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ConsoleHelper.cs",
+              "DocumentMoniker": "C:\\Projects\\RailwayTicketSystem\\PL\\Helpers\\ConsoleHelper.cs",
+              "RelativeDocumentMoniker": "PL\\Helpers\\ConsoleHelper.cs",
+              "ToolTip": "C:\\Projects\\RailwayTicketSystem\\PL\\Helpers\\ConsoleHelper.cs",
+              "RelativeToolTip": "PL\\Helpers\\ConsoleHelper.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T14:34:15.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "C:\\Projects\\RailwayTicketSystem\\PL\\Menu.cs",
+              "RelativeDocumentMoniker": "PL\\Menu.cs",
+              "ToolTip": "C:\\Projects\\RailwayTicketSystem\\PL\\Menu.cs",
+              "RelativeToolTip": "PL\\Menu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T14:32:29.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookingService.cs",
+              "DocumentMoniker": "C:\\Projects\\RailwayTicketSystem\\BLL\\Services\\BookingService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\BookingService.cs",
+              "ToolTip": "C:\\Projects\\RailwayTicketSystem\\BLL\\Services\\BookingService.cs",
+              "RelativeToolTip": "BLL\\Services\\BookingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T14:30:49.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OverCapacityException.cs",
+              "DocumentMoniker": "C:\\Projects\\RailwayTicketSystem\\BLL\\Exceptions\\OverCapacityException.cs",
+              "RelativeDocumentMoniker": "BLL\\Exceptions\\OverCapacityException.cs",
+              "ToolTip": "C:\\Projects\\RailwayTicketSystem\\BLL\\Exceptions\\OverCapacityException.cs",
+              "RelativeToolTip": "BLL\\Exceptions\\OverCapacityException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T14:30:10.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BookingRepository.cs",
+              "DocumentMoniker": "C:\\Projects\\RailwayTicketSystem\\DAL\\BookingRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\BookingRepository.cs",
+              "ToolTip": "C:\\Projects\\RailwayTicketSystem\\DAL\\BookingRepository.cs",
+              "RelativeToolTip": "DAL\\BookingRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T14:29:17.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Projects\\RailwayTicketSystem\\PL\\Program.cs",
+              "RelativeDocumentMoniker": "PL\\Program.cs",
+              "ToolTip": "C:\\Projects\\RailwayTicketSystem\\PL\\Program.cs",
+              "RelativeToolTip": "PL\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAiwBYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T14:18:03.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PL",
+              "DocumentMoniker": "C:\\Projects\\RailwayTicketSystem\\PL\\PL.csproj",
+              "RelativeDocumentMoniker": "PL\\PL.csproj",
+              "ToolTip": "C:\\Projects\\RailwayTicketSystem\\PL\\PL.csproj",
+              "RelativeToolTip": "PL\\PL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-17T14:21:39.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CustomerRepository.cs",
+              "DocumentMoniker": "C:\\Projects\\RailwayTicketSystem\\DAL\\CustomerRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\CustomerRepository.cs",
+              "ToolTip": "C:\\Projects\\RailwayTicketSystem\\DAL\\CustomerRepository.cs",
+              "RelativeToolTip": "DAL\\CustomerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T14:28:47.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RouteRepository.cs",
+              "DocumentMoniker": "C:\\Projects\\RailwayTicketSystem\\DAL\\RouteRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\RouteRepository.cs",
+              "ToolTip": "C:\\Projects\\RailwayTicketSystem\\DAL\\RouteRepository.cs",
+              "RelativeToolTip": "DAL\\RouteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T14:28:08.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TrainRepository.cs",
+              "DocumentMoniker": "C:\\Projects\\RailwayTicketSystem\\DAL\\TrainRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\TrainRepository.cs",
+              "ToolTip": "C:\\Projects\\RailwayTicketSystem\\DAL\\TrainRepository.cs",
+              "RelativeToolTip": "DAL\\TrainRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T14:27:36.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "JsonRepository.cs",
+              "DocumentMoniker": "C:\\Projects\\RailwayTicketSystem\\DAL\\JsonRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\JsonRepository.cs",
+              "ToolTip": "C:\\Projects\\RailwayTicketSystem\\DAL\\JsonRepository.cs",
+              "RelativeToolTip": "DAL\\JsonRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T14:26:17.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Projects\\RailwayTicketSystem\\DAL\\IRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\IRepository.cs",
+              "ToolTip": "C:\\Projects\\RailwayTicketSystem\\DAL\\IRepository.cs",
+              "RelativeToolTip": "DAL\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T14:25:34.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "C:\\Projects\\RailwayTicketSystem\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "Models\\Booking.cs",
+              "ToolTip": "C:\\Projects\\RailwayTicketSystem\\Models\\Booking.cs",
+              "RelativeToolTip": "Models\\Booking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T14:25:03.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Projects\\RailwayTicketSystem\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "Models\\Customer.cs",
+              "ToolTip": "C:\\Projects\\RailwayTicketSystem\\Models\\Customer.cs",
+              "RelativeToolTip": "Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T14:24:42.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Route.cs",
+              "DocumentMoniker": "C:\\Projects\\RailwayTicketSystem\\Models\\Route.cs",
+              "RelativeDocumentMoniker": "Models\\Route.cs",
+              "ToolTip": "C:\\Projects\\RailwayTicketSystem\\Models\\Route.cs",
+              "RelativeToolTip": "Models\\Route.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T14:24:17.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Train.cs",
+              "DocumentMoniker": "C:\\Projects\\RailwayTicketSystem\\Models\\Train.cs",
+              "RelativeDocumentMoniker": "Models\\Train.cs",
+              "ToolTip": "C:\\Projects\\RailwayTicketSystem\\Models\\Train.cs",
+              "RelativeToolTip": "Models\\Train.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T14:23:53.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Tests",
+              "DocumentMoniker": "C:\\Projects\\RailwayTicketSystem\\Tests\\Tests.csproj",
+              "RelativeDocumentMoniker": "Tests\\Tests.csproj",
+              "ToolTip": "C:\\Projects\\RailwayTicketSystem\\Tests\\Tests.csproj",
+              "RelativeToolTip": "Tests\\Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-17T14:23:21.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BLL",
+              "DocumentMoniker": "C:\\Projects\\RailwayTicketSystem\\BLL\\BLL.csproj",
+              "RelativeDocumentMoniker": "BLL\\BLL.csproj",
+              "ToolTip": "C:\\Projects\\RailwayTicketSystem\\BLL\\BLL.csproj",
+              "RelativeToolTip": "BLL\\BLL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-17T14:20:45.671Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
